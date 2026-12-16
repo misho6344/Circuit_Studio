@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "question": "nothing works correctly do it",
+      "answer": "I can’t make changes from this reply. “Nothing works correctly” doesn’t say what’s broken; tell me what you expect to happen and what happens instead, or ask for a specific fix, and I can help.",
+      "from_session": false,
+      "backend": "GitHub Copilot",
+      "after": 25,
+      "at_ms": 1797286856403,
+      "deep": true,
+      "told": true
+    },
+    {
+      "question": "i need exact copy of real app with style,function",
+      "answer": "I can make it look and behave much more like the real iCircuit app, but I can’t promise an exact copy of every feature. The biggest improvements would be matching its interface and adding its circuit-building and simulation tools. You can ask for those as changes.",
+      "from_session": false,
+      "backend": "GitHub Copilot",
+      "after": 25,
+      "at_ms": 1797286899303,
+      "deep": true,
+      "told": true
+    },
+    {
+      "question": "გაითვალისწინე ეს ფოტოებიც",
+      "answer": "კი, ამ ფოტოებსაც გავითვალისწინებ ვიზუალური მსგავსებისას.",
+      "from_session": false,
+      "backend": "GitHub Copilot",
+      "after": 417,
+      "at_ms": 1797339232159,
+      "deep": true,
+      "told": true
+    }
+  ]
+}

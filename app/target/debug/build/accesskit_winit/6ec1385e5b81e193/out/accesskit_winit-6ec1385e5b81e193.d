@@ -1,0 +1,9 @@
+C:\Users\user\Documents\Craft Anything\i-want-icircuit-exact-clone\app\target\debug\build\accesskit_winit/6ec1385e5b81e193\out\accesskit_winit-6ec1385e5b81e193.d: C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\user\Documents\Craft Anything\i-want-icircuit-exact-clone\app\target\debug\build\accesskit_winit/6ec1385e5b81e193\out\libaccesskit_winit-6ec1385e5b81e193.rlib: C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\user\Documents\Craft Anything\i-want-icircuit-exact-clone\app\target\debug\build\accesskit_winit/6ec1385e5b81e193\out\libaccesskit_winit-6ec1385e5b81e193.rmeta: C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs
+
+C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\lib.rs:
+C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\mod.rs:
+C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.23.1\src\platform_impl\windows.rs:
